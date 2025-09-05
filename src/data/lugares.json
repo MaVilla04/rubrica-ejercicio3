@@ -12,5 +12,12 @@
     "imagen": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Cabo_San_Juan%2C_Parque_Tayrona.jpg",
     "descripcion": "Reserva natural que combina playas paradisíacas y selva tropical. Habitado ancestralmente por comunidades indígenas de la Sierra Nevada de Santa Marta.",
     "ubicacion": "Departamento del Magdalena, a 34 km de Santa Marta."
+  },
+  {
+    "id": 3,
+    "nombre": "Caño Cristales",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ca%C3%B1o_Cristales.jpg",
+    "descripcion": "Conocido como 'el río de los cinco colores' por las plantas acuáticas que le dan tonalidades rojas, verdes, amarillas, azules y negras. Es considerado uno de los ríos más hermosos del mundo.",
+    "ubicacion": "Serranía de la Macarena, departamento del Meta."
   }
 ]
