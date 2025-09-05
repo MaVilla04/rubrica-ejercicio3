@@ -1,0 +1,25 @@
+---
+import type { CollectionEntry } from "astro:content";
+interface Props {
+  lugar: CollectionEntry<"lugares">;
+}
+
+const { lugar } = Astro.props;
+const { nombre, imagen, descripcion, ubicacion } = lugar.data;
+---
+
+<article
+  class="flex flex-col p-4 m-2.5 border border-blue-400 rounded-lg hover:shadow-lg"
+>
+  <h4 class="text-xl font-semibold">{nombre}</h4>
+  <img
+    src={imagen}
+    alt={"imagen: " + nombre}
+    class="mx-auto my-4 mb-2 w-180 h-112 rounded-md"
+  />
+  <div>
+    <p class="text-wrap">{descripcion}</p>
+    <p class="font-semibold">Ubicación</p>
+    <p class="text-wrap">{ubicacion}</p>
+  </div>
+</article>
