@@ -5,5 +5,12 @@
     "imagen": "https://upload.wikimedia.org/wikipedia/commons/3/34/Cartagena_de_Indias_-_Colombia.jpg",
     "descripcion": "Ciudad amurallada fundada en 1533, declarada Patrimonio de la Humanidad por la UNESCO. Fue uno de los puertos más importantes durante la colonia y conserva una arquitectura colonial única.",
     "ubicacion": "Costa norte de Colombia, a orillas del mar Caribe."
+  },
+  {
+    "id": 2,
+    "nombre": "Parque Nacional Natural Tayrona",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Cabo_San_Juan%2C_Parque_Tayrona.jpg",
+    "descripcion": "Reserva natural que combina playas paradisíacas y selva tropical. Habitado ancestralmente por comunidades indígenas de la Sierra Nevada de Santa Marta.",
+    "ubicacion": "Departamento del Magdalena, a 34 km de Santa Marta."
   }
 ]
