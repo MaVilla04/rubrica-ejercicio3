@@ -26,5 +26,12 @@
     "imagen": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Cocora_Valley_Palms.JPG",
     "descripcion": "Región productora de café, declarada Paisaje Cultural Cafetero de la Humanidad por la UNESCO. Reconocida por sus fincas cafeteras, pueblos coloniales y el Valle de Cocora.",
     "ubicacion": "Departamentos de Caldas, Quindío y Risaralda, en la zona andina de Colombia."
+  },
+  {
+    "id": 5,
+    "nombre": "San Andrés y Providencia",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Isla_San_Andres.jpg",
+    "descripcion": "Islas del Caribe colombiano famosas por su mar de siete colores, playas de arena blanca y una rica cultura raizal.",
+    "ubicacion": "Archipiélago en el mar Caribe, al noroeste de Colombia."
   }
 ]
